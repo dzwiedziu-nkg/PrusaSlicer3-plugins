@@ -100,7 +100,7 @@ ln -sfn "$PWD/support-ironing/com.github.dzwiedziu-nkg.support-ironing" \
 
 The data directory is `~/.config/PrusaSlicer3-dev` on Linux, `%APPDATA%\PrusaSlicer3-dev` on
 Windows and `~/Library/Application Support/PrusaSlicer3-dev` on macOS (the `-dev` suffix comes
-from the alpha version the fork tracks). Removing the symlink disables the plugin. Since
+from the alpha or beta version the fork tracks). Removing the symlink disables the plugin. Since
 `3.0.0-alpha13` the slicer skips - silently, at INFO log level - any bundle whose
 `min_slicer_version` is above its own, and in semver a plain `3.0.0` is *above* every
 `3.0.0-alphaN`; the manifests here say `3.0.0-alpha11` for that reason. The directories are

@@ -123,7 +123,7 @@ Start plugin-launcher, tick the plugins you want and press "Apply and start Prus
 What each plugin does is in its README under plugins/, and what can be tuned is in its
 settings.lua. The launcher links the ticked plugins from this folder into the slicer's data
 directory, so after moving the folder run the launcher again. The data directory is the one
-a stock PrusaSlicer 3 alpha uses: profiles are shared with it.
+a stock PrusaSlicer 3 alpha or beta uses: profiles are shared with it.
 
 README
     # Outside the text above on purpose: bash 3.2, which macOS has, cannot parse a case inside $( ).

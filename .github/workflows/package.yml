@@ -54,7 +54,8 @@ jobs:
             sudo apt-get update
             # The fork's doc/Build.md list, then what the launcher and its test need.
             sudo apt-get install -y git build-essential autoconf cmake libtool libglu1-mesa-dev libgtk-3-dev \
-              libdbus-1-dev libwebkit2gtk-4.1-dev libhidapi-dev texinfo python3-tk python3-venv xvfb ;;
+              libdbus-1-dev libwebkit2gtk-4.1-dev libhidapi-dev texinfo libegl-dev libwayland-dev \
+              python3-tk python3-venv xvfb ;;
           macOS)
             brew install automake cmake git gettext libtool texinfo ;;
           esac
